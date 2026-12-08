@@ -267,6 +267,17 @@ order = 2000
 usual_reporters = []
 
 [[projects]]
+emoji = 'extera'
+name = 'Extera'
+title = 'Extera'
+description = 'A Matrix client for the modern age.'
+website = 'https://extera.xyz'
+default_section = 'clients'
+usual_reporters = [
+  '@rustyraven:extera.xyz',
+]
+
+[[projects]]
 emoji = 'Robrix'
 name = 'robrix'
 title = 'Robrix'
