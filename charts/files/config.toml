@@ -315,7 +315,7 @@ usual_reporters = [
 emoji = 'FluffyChat'
 name = 'fluffychat'
 title = 'FluffyChat'
-description = 'The cutest instant messenger in the [matrix].'
+description = 'The cutest instant messenger on Matrix.'
 website = 'https://fluffychat.im'
 default_section = 'clients'
 usual_reporters = [
@@ -326,8 +326,8 @@ usual_reporters = [
 emoji = '< polycule >'
 name = 'polycule'
 title = '< polycule >'
-description = '< polycule > is a geeky and efficient [matrix] client for power users.'
-website = 'https://polycule.im'
+description = 'A geeky and efficient Matrix client for power users.'
+website = 'https://gitlab.com/polycule_client/polycule'
 default_section = 'clients'
 usual_reporters = [
   '@braid:alsace.hair',
@@ -351,7 +351,7 @@ emoji = 'Hydrogen'
 name = 'hydrogen'
 title = 'Hydrogen'
 description = 'Hydrogen is a lightweight Matrix client with legacy and mobile browser support.'
-website = 'https://github.com/vector-im/hydrogen-web'
+website = 'https://github.com/element-hq/hydrogen-web'
 default_section = 'clients'
 usual_reporters = [
   '@bwindels:matrix.org',
@@ -433,7 +433,7 @@ emoji = 'Emt Web'
 name = 'element-web'
 title = 'Element Web/Desktop'
 description = 'Secure and independent communication, connected via Matrix. Come talk with us in [#element-web:matrix.org](https://matrix.to/#/#element-web:matrix.org)!'
-website = 'https://github.com/vector-im/element-web'
+website = 'https://github.com/element-hq/element-web'
 default_section = 'clients'
 usual_reporters = [
   '@daniellekirkwood:one.ems.host',
@@ -444,7 +444,7 @@ emoji = 'Emt iOS'
 name = 'element-ios'
 title = 'Element iOS'
 description = 'Secure and independent communication for iOS, connected via Matrix. Come talk with us in [#element-ios:matrix.org](https://matrix.to/#/#element-ios:matrix.org)!'
-website = 'https://github.com/vector-im/element-ios'
+website = 'https://github.com/element-hq/element-ios'
 default_section = 'clients'
 usual_reporters = [
   '@Manu:matrix.org',
@@ -457,7 +457,7 @@ emoji = 'Emt Android'
 name = 'element-android'
 title = 'Element Android'
 description = 'Secure and independent communication for Android, connected via Matrix. Come talk with us in [#element-android:matrix.org](https://matrix.to/#/#element-android:matrix.org)!'
-website = 'https://github.com/vector-im/element-android'
+website = 'https://github.com/element-hq/element-android'
 default_section = 'clients'
 usual_reporters = [
   '@benoit.marty:matrix.org',
@@ -481,7 +481,7 @@ emoji = 'Dendrite'
 name = 'dendrite'
 title = 'Dendrite'
 description = 'Second generation Matrix homeserver.'
-website = 'https://github.com/matrix-org/dendrite'
+website = 'https://github.com/element-hq/dendrite'
 default_section = 'servers'
 usual_reporters = [
   '@s7evink:matrix.org',
@@ -571,7 +571,7 @@ emoji = 'standupbot'
 name = 'standupbot'
 title = 'standupbot'
 description = 'Standupbot helps automate the process of writing nicely formatted daily standup posts and sending that standup post to a shared, configurable standup room.'
-website = 'https://sr.ht/~sumner/standupbot/'
+website = 'https://github.com/beeper/standupbot'
 default_section = 'bots'
 usual_reporters = [
   '@sumner:sumnerevans.com',
@@ -637,7 +637,7 @@ emoji = 'simplematrixbotlib'
 name = 'simplematrixbotlib'
 title = 'simplematrixbotlib'
 description = 'An easy to use bot library for the Matrix ecosystem written in Python and based on matrix-nio.'
-website = 'https://github.com/KrazyKirby99999/simple-matrix-bot-lib'
+website = 'https://codeberg.org/imbev/simplematrixbotlib'
 default_section = 'sdks'
 usual_reporters = [
   '@krazykirby99999:matrix.org',
@@ -687,22 +687,11 @@ usual_reporters = [
 ]
 
 [[projects]]
-emoji = 'MinesTRIX'
-name = 'minestrix'
-title = 'MinesTRIX'
-description = 'A privacy focused social media based on Matrix.'
-website = 'https://minestrix.henri2h.fr'
-default_section = 'projects'
-usual_reporters = [
-  '@henri2h:carnot.cc',
-]
-
-[[projects]]
 emoji = 'hookshot'
 name = 'matrix-hookshot'
 title = 'matrix-hookshot'
 description = 'A multi purpose multi platform bridge, connecting to GitHub, GitLab, Jira, Webhooks and more.'
-website = 'https://github.com/Half-Shot/matrix-hookshot'
+website = 'https://github.com/matrix-org/matrix-hookshot'
 default_section = 'bridges'
 usual_reporters = [
   '@Half-Shot:half-shot.uk',
@@ -735,7 +724,7 @@ emoji = 'Trixnity'
 name = 'trixnity'
 title = 'Trixnity'
 description = 'Multiplatform Kotlin SDK for developing Clients, Bots, Appservices and Servers.'
-website = 'https://gitlab.com/trixnity/trixnity'
+website = 'https://gitlab.com/connect2x/trixnity/trixnity'
 default_section = 'sdks'
 usual_reporters = [
   '@benedict:imbitbu.de',
@@ -803,7 +792,7 @@ emoji = 'pops-viewr'
 name = 'populus-viewer'
 title = 'Populus Viewer'
 description = 'A Social Annotation Tool Powered by Matrix.'
-website = 'https://github.com/opentower/populus-viewer'
+website = 'https://github.com/lottec-ufpb/populus-viewer'
 default_section = 'non-chat-clients'
 usual_reporters = [
   '@gleachkr:matrix.org',
@@ -818,18 +807,6 @@ website = 'https://github.com/turt2live/matrix-dimension'
 default_section = 'sdks'
 usual_reporters = [
   '@travis:t2l.io',
-]
-
-[[projects]]
-emoji = 'commit'
-name = 'matrix-commit'
-title = 'matrix-commit'
-description = 'A Github Action for sending messages to a Matrix Room.'
-website = 'https://github.com/KrazyKirby99999/matrix-commit'
-default_section = 'ops'
-usual_reporters = [
-  '@krazykirby99999:matrix.org',
-  '@imbev:matrix.org',
 ]
 
 [[projects]]
@@ -892,7 +869,7 @@ emoji = 'matrix-media-repo'
 name = 'matrix-media-repo'
 title = 'matrix-media-repo'
 description = 'Matrix media repository with multi-domain in mind.'
-website = 'https://github.com/turt2live/matrix-media-repo'
+website = 'https://github.com/t2bot/matrix-media-repo'
 default_section = 'servers'
 usual_reporters = [
   '@travis:t2l.io',
@@ -980,7 +957,7 @@ emoji = 'gh-bot'
 name = 'gh-bot'
 title = 'GH-Bot'
 description = 'The worst (according to its author!) but simplest webhook bot for GitHub and Matrix.'
-website = 'https://github.com/Jaedotmoe/gh-bot'
+website = 'https://github.com/j4lc/gh-bot'
 default_section = 'bots'
 usual_reporters = [
   '@me:jae.fi',
@@ -1046,7 +1023,7 @@ emoji = 'sailtrix'
 name = 'sailtrix'
 title = 'Sailtrix'
 description = 'Sailtrix is a Matrix client for SailfishOS.'
-website = 'https://gitlab.com/HengYeDev/harbour-sailtrix'
+website = 'https://gitlab.com/sailtrix/harbour-sailtrix'
 default_section = 'clients'
 usual_reporters = [
   '@hengyedev:mozilla.org',
@@ -1105,18 +1082,6 @@ website = 'https://github.com/LorenDB/nheko-krunner'
 default_section = 'non-chat-clients'
 usual_reporters = [
   '@lorendb:matrix.org',
-]
-
-[[projects]]
-emoji = 'matrix-wordle'
-name = 'matrix-wordle'
-title = 'matrix-wordle'
-description = 'An implementation of the popular Wordle game for the Matrix Protocol.'
-website = 'https://github.com/KrazyKirby99999/matrix-wordle'
-default_section = 'bots'
-usual_reporters = [
-  '@krazykirby99999:matrix.org',
-  '@imbev:matrix.org',
 ]
 
 [[projects]]
@@ -1221,17 +1186,6 @@ website = 'https://github.com/ouchadam/small-talk'
 default_section = 'clients'
 usual_reporters = [
   '@ouchadam:matrix.org',
-]
-
-[[projects]]
-emoji = 'gatho'
-name = 'gatho'
-title = 'Gatho'
-description = 'Invite friends to your event with a one-click RSVP link - no matter which chat/social app they use!'
-website = 'https://gatho.party'
-default_section = 'non-chat-clients'
-usual_reporters = [
-  '@jake:matrix.gatho.party',
 ]
 
 [[projects]]
@@ -1353,7 +1307,7 @@ emoji = 'chatterbox'
 name = 'chatterbox'
 title = 'Chatterbox'
 description = 'Chatterbox lets you securely embed Hydrogen on any website!'
-website = 'https://github.com/vector-im/chatterbox'
+website = 'https://github.com/element-hq/chatterbox'
 default_section = 'clients'
 usual_reporters = [
   '@rxl881:vector.modular.im',
@@ -1375,7 +1329,7 @@ emoji = 'mx-room-emt'
 name = 'matrix-room-element'
 title = 'matrix-room-element'
 description = 'A custom html element, web component, to display the latest messages from a Matrix room.'
-website = 'https://gitlab.com/sctlib/matrix-room-element'
+website = 'https://gitlab.com/sctlib/mwc'
 default_section = 'sdks'
 usual_reporters = [
   '@ugp:matrix.org',
@@ -1430,7 +1384,7 @@ emoji = 'telodendria'
 name = 'telodendria'
 title = 'Telodendria'
 description = 'An open source Matrix homeserver implementation written from scratch in ANSI C and designed to be lightweight and simple, yet functional.'
-website = 'https://telodendria.io'
+website = 'https://github.com/Telodendria/Telodendria'
 default_section = 'servers'
 usual_reporters = [
   '@jordan:bancino.net',
@@ -1452,7 +1406,7 @@ emoji = 'flip bot'
 name = 'flip-matrix-bot'
 title = 'flip-matrix-bot'
 description = 'A Matrix bot for the [Friendly Linux Players](https://friendlylinuxplayers.org/) community.'
-website = 'https://gitlab.com/FriendlyLinuxPlayers/flip-matrix-bot'
+website = 'https://gitlab.com/FriendlyLinuxPlayers/bots/flip-matrix-bot'
 default_section = 'bots'
 usual_reporters = [
   '@HER0:matrix.org',
@@ -1463,7 +1417,7 @@ emoji = 'Emt X iOS'
 name = 'element-x-ios'
 title = 'Element X iOS'
 description = 'A total rewrite of Element iOS using the Matrix Rust SDK underneath and targeting devices running iOS 17+.'
-website = 'https://github.com/vector-im/element-x-ios'
+website = 'https://github.com/element-hq/element-x-ios'
 default_section = 'clients'
 usual_reporters = [
   '@Manu:matrix.org',
@@ -1476,7 +1430,7 @@ emoji = 'Emt X Android'
 name = 'element-x-android'
 title = 'Element X Android'
 description = 'Android Matrix messenger application using the Matrix Rust SDK and Jetpack Compose.'
-website = 'https://github.com/vector-im/element-x-android'
+website = 'https://github.com/element-hq/element-x-android'
 default_section = 'clients'
 usual_reporters = [
   '@benoit.marty:matrix.org',
@@ -1511,7 +1465,7 @@ emoji = 'libkazv'
 name = 'libkazv'
 title = 'libkazv'
 description = 'libkazv is a Matrix client sdk built upon lager and the value-oriented design it enables.'
-website = 'https://iron.lily-is.land/diffusion/L/'
+website = 'https://r.lily-is.land/the-kazv-project/libkazv'
 default_section = 'sdks'
 usual_reporters = [
   '@nannanko:tusooa.xyz',
@@ -1781,7 +1735,7 @@ emoji = 'venator'
 name = 'Venator'
 title = 'Venator'
 description = 'Venator is an independently maintained Matrix homeserver, written from scratch in Go using the mautrix-go SDK.'
-website = 'https://timedout.codeberg.page/venator'
+website = 'https://codeberg.org/matrix-venator/venator'
 default_section = 'servers'
 usual_reporters = [
   '@nex:starstruck.systems',
